@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Replex | Productos</title>
+  <meta
+    name="description"
+    content="Portafolio de productos ecológicos Replex para exterminar o ahuyentar cucarachas, hormigas y zancudos."
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header class="page-hero">
+    <nav class="navbar">
+      <a class="brand" href="index.html" aria-label="Replex, ir a inicio">
+        <img class="brand-logo" src="../assets/logo-replex.svg" alt="Replex">
+      </a>
+
+      <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-links">
+        <a href="index.html">Inicio</a>
+        <a class="is-active" href="productos.html">Productos</a>
+        <a href="historia.html">Historia</a>
+        <a href="garantia.html">Garantía</a>
+        <a href="contacto.html">Contacto</a>
+      </div>
+    </nav>
+
+    <div class="page-hero-body">
+      <p class="eyebrow">Portafolio</p>
+      <h1>Productos diseñados para exterminar o ahuyentar insectos.</h1>
+      <p class="hero-text">
+        Nuestros productos son utilizados para exterminar o ahuyentar cucarachas, hormigas y zancudos.
+      </p>
+    </div>
+  </header>
+
+  <main>
+    <section class="section section-dark">
+      <div class="products-grid">
+        <article class="product-card">
+          <div class="product-top">
+            <p class="product-name">Aeroplex</p>
+            <p class="product-price">CRC 2.990</p>
+          </div>
+          <p class="product-description">Spray utilizado para exterminar insectos.</p>
+          <ul>
+            <li>Contenido neto: 400 mL</li>
+            <li>Duración: 1 año</li>
+            <li>Olores disponibles: Menta y Lavanda</li>
+          </ul>
+          <button class="product-toggle" type="button" data-product-toggle aria-expanded="false">
+            Ver
+          </button>
+          <div class="product-gallery product-gallery-spray" data-product-gallery hidden>
+            <figure class="product-shot">
+              <img src="../assets/products/aeroplex-menta.svg" alt="Aeroplex aroma menta">
+              <figcaption>Menta</figcaption>
+            </figure>
+            <figure class="product-shot">
+              <img src="../assets/products/aeroplex-lavanda.svg" alt="Aeroplex aroma lavanda">
+              <figcaption>Lavanda</figcaption>
+            </figure>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-top">
+            <p class="product-name">Lumex</p>
+            <p class="product-price">CRC 2.300</p>
+          </div>
+          <p class="product-description">Vela utilizada para ahuyentar a los insectos.</p>
+          <ul>
+            <li>Contenido neto: 500 g</li>
+            <li>Duración: 1 año</li>
+            <li>Olores disponibles: Menta, Lavanda y Naranja</li>
+          </ul>
+          <button class="product-toggle" type="button" data-product-toggle aria-expanded="false">
+            Ver
+          </button>
+          <div class="product-gallery" data-product-gallery hidden>
+            <figure class="product-shot">
+              <img src="../assets/products/lumex-menta.svg" alt="Lumex aroma menta">
+              <figcaption>Menta</figcaption>
+            </figure>
+            <figure class="product-shot">
+              <img src="../assets/products/lumex-lavanda.svg" alt="Lumex aroma lavanda">
+              <figcaption>Lavanda</figcaption>
+            </figure>
+            <figure class="product-shot">
+              <img src="../assets/products/lumex-naranja.svg" alt="Lumex aroma naranja">
+              <figcaption>Naranja</figcaption>
+            </figure>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-top">
+            <p class="product-name">Cenitox</p>
+            <p class="product-price">CRC 1.200</p>
+          </div>
+          <p class="product-description">Polvo utilizado para exterminar insectos.</p>
+          <ul>
+            <li>Contenido neto: 75 g</li>
+            <li>Duración: 6 meses</li>
+            <li>No contiene olor</li>
+          </ul>
+          <button class="product-toggle" type="button" data-product-toggle aria-expanded="false">
+            Ver
+          </button>
+          <div class="product-gallery product-gallery-single" data-product-gallery hidden>
+            <figure class="product-shot">
+              <img src="../assets/products/cenitox.svg" alt="Presentación de Cenitox">
+              <figcaption>Presentación estándar</figcaption>
+            </figure>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-grid">
+      <div>
+        <p class="section-tag">Siguiente paso</p>
+        <h2>Consulta detalles, garantía o formas de contacto.</h2>
+      </div>
+
+      <div class="contact-card">
+        <p><a href="garantia.html">Ver garantía del producto</a></p>
+        <p><a href="contacto.html">Solicitar información</a></p>
+      </div>
+    </div>
+
+    <p class="footer-copy">
+      &copy; <span id="year"></span> Replex. Todos los derechos reservados.
+    </p>
+  </footer>
+
+  <script src="../js/script.js"></script>
+</body>
+</html>

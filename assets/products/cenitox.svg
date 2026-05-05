@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 820">
+  <rect width="520" height="820" rx="32" fill="#f6f1eb"/>
+  <ellipse cx="260" cy="782" rx="126" ry="16" fill="rgba(0,0,0,0.10)"/>
+
+  <rect x="160" y="72" width="200" height="118" rx="34" fill="#111111"/>
+  <rect x="176" y="58" width="168" height="38" rx="19" fill="#0b0b0b"/>
+  <ellipse cx="300" cy="78" rx="34" ry="10" fill="#5d5d5d" opacity="0.55"/>
+  <circle cx="326" cy="72" r="8" fill="#181818"/>
+
+  <rect x="126" y="186" width="268" height="554" rx="34" fill="#fdfdfd" stroke="#cfd4db" stroke-width="6"/>
+  <rect x="138" y="198" width="244" height="530" rx="28" fill="none" stroke="#edf1f5" stroke-width="8"/>
+
+  <path d="M152 252 C198 222 322 224 366 252 L366 694 C320 720 200 720 152 694 Z" fill="#f4f1ea"/>
+  <path d="M164 270 C198 250 322 250 354 270 L354 680 C314 694 204 694 164 680 Z" fill="#f9f7f2"/>
+
+  <rect x="166" y="314" width="188" height="330" rx="80" fill="#b86d2d"/>
+  <rect x="166" y="314" width="188" height="330" rx="80" fill="url(#labelShade)" opacity="0.35"/>
+
+  <text x="260" y="402" text-anchor="middle" font-size="44" font-family="Georgia, serif" font-weight="700" fill="#fff8f0">Cenitox</text>
+  <text x="260" y="482" text-anchor="middle" font-size="18" font-family="Arial, sans-serif" font-weight="700" fill="#fff8f0">"De fumar a fumigar"</text>
+
+  <circle cx="260" cy="548" r="32" fill="#fff"/>
+  <circle cx="260" cy="548" r="29" fill="none" stroke="#ff3b30" stroke-width="7"/>
+  <line x1="239" y1="569" x2="281" y2="527" stroke="#ff3b30" stroke-width="7" stroke-linecap="round"/>
+  <g stroke="#222" stroke-width="3.4" stroke-linecap="round" fill="none">
+    <line x1="260" y1="535" x2="260" y2="561"/>
+    <line x1="247" y1="545" x2="273" y2="545"/>
+    <line x1="251" y1="533" x2="243" y2="521"/>
+    <line x1="269" y1="533" x2="277" y2="521"/>
+    <line x1="249" y1="556" x2="239" y2="568"/>
+    <line x1="271" y1="556" x2="281" y2="568"/>
+    <line x1="252" y1="538" x2="241" y2="536"/>
+    <line x1="268" y1="538" x2="279" y2="536"/>
+    <line x1="252" y1="552" x2="241" y2="556"/>
+    <line x1="268" y1="552" x2="279" y2="556"/>
+  </g>
+
+  <text x="260" y="620" text-anchor="middle" font-size="20" font-family="Arial, sans-serif" font-weight="700" fill="#fff8f0">Cont. Neto 75 g</text>
+  <text x="260" y="682" text-anchor="middle" font-size="24" font-family="Arial, sans-serif" font-weight="700" letter-spacing="3" fill="#fff8f0">Replex</text>
+
+  <defs>
+    <linearGradient id="labelShade" x1="166" y1="314" x2="354" y2="644" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#8b4f1e"/>
+      <stop offset="1" stop-color="#d88a45"/>
+    </linearGradient>
+  </defs>
+</svg>

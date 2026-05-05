@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 900">
+  <rect width="420" height="900" rx="32" fill="#f6f1eb"/>
+  <ellipse cx="210" cy="860" rx="90" ry="14" fill="rgba(0,0,0,0.10)"/>
+  <path d="M235 90 C252 66 292 62 304 92 C309 106 299 129 272 140 L286 168 L206 168 L213 116 C214 99 222 89 235 90 Z" fill="#edf3f5" stroke="#d3dce1" stroke-width="5"/>
+  <rect x="160" y="152" width="100" height="54" rx="18" fill="#edf3f5" stroke="#d3dce1" stroke-width="5"/>
+  <rect x="148" y="202" width="124" height="568" rx="54" fill="#fefefe" stroke="#ced8df" stroke-width="6"/>
+  <rect x="160" y="278" width="100" height="372" rx="50" fill="#095766"/>
+  <text x="210" y="350" text-anchor="middle" font-size="34" font-family="Georgia, serif" font-weight="700" fill="#fff8f0">Aeroplex</text>
+  <text x="210" y="385" text-anchor="middle" font-size="16" font-family="Arial, sans-serif" letter-spacing="6" fill="#fff8f0">LAVANDA</text>
+  <text x="210" y="496" text-anchor="middle" font-size="18" font-family="Arial, sans-serif" fill="#fff8f0">"De fumar"</text>
+  <text x="210" y="526" text-anchor="middle" font-size="18" font-family="Arial, sans-serif" fill="#fff8f0">a fumigar"</text>
+  <text x="210" y="610" text-anchor="middle" font-size="15" font-family="Arial, sans-serif" fill="#fff8f0">Cont. Neto 400 mL</text>
+</svg>

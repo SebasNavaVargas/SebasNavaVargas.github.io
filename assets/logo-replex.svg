@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 180" role="img" aria-labelledby="logoTitle logoDesc">
+  <title id="logoTitle">Logo de Replex</title>
+  <desc id="logoDesc">Wordmark de Replex en color crema sobre fondo teal oscuro.</desc>
+  <rect width="640" height="180" rx="24" fill="#145f6c"/>
+  <text
+    x="320"
+    y="114"
+    text-anchor="middle"
+    font-family="Georgia, 'Times New Roman', serif"
+    font-size="76"
+    font-weight="700"
+    letter-spacing="12"
+    fill="#e7d9c9"
+  >
+    REPLEX
+  </text>
+</svg>
